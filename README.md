@@ -101,7 +101,7 @@ Fetching quote from /dev/brain... ███████████████�
 ```
 
 <!--QUOTE:START-->
-> *"The graveyard of startups is full of perfect codebases."*
+> *"Users don't see your codebase. They see whether it works."*
 >
 > — **mufasa@github**
 <!--QUOTE:END-->
